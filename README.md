@@ -1,79 +1,77 @@
 # GenAI Learning Lab
 
-**Industry-style structured learning repository** for Generative AI, RAG, Agents, MCP, CrewAI, and practical projects.
+**Simple, beginner-friendly lab for RAG, agents, multi-agent, and MCP.**
 
-This repo reorganizes materials from the raw course dump ([bode_casics_aigen](https://github.com/yash9614/bode_casics_aigen)) into a clean, professional format with:
-- Clear learning objectives
-- Architecture diagrams (Mermaid)
-- Setup instructions
-- Key concepts
-- Project breakdowns
-- Links back to original notebooks/code
-
-> **How to use:** Work through the modules in order. Read each README before running code. Copy notebooks or code into your own working directory as needed. Original materials remain untouched in the source repo.
+Start with concepts and interview questions, then follow the modules.
 
 ---
 
-## Learning Path Overview
+## Start Here
 
-| Stage | Module | Focus | Level |
-|-------|--------|-------|-------|
-| 1 | [01-foundations](./01-foundations) | LLM calls, parameters, prompt engineering | Beginner |
-| 2 | [02-vector-databases](./02-vector-databases) | ChromaDB, embeddings, metadata filtering | Beginner–Medium |
-| 3 | [03-rag-systems](./03-rag-systems) | Document loaders, text splitters, full RAG pipelines | Medium |
-| 4 | [04-agents-and-tools](./04-agents-and-tools) | Tool calling, semantic routers, SQL agents | Medium |
-| 5 | [05-multi-agent](./05-multi-agent) | CrewAI crews, email agents, collaboration | Medium–Advanced |
-| 6 | [06-mcp](./06-mcp) | Model Context Protocol servers & clients | Advanced |
-| 7 | [07-projects](./07-projects) | End-to-end projects (Real Estate, E-commerce, Leave Management, Finance) | Medium–Advanced |
-| 8 | [08-fine-tuning](./08-fine-tuning) | Fine-tuning exercises | Advanced |
-| 9 | [course-agents](./course-agents) | Structured agent course (from course-gen-ai-main) | Advanced |
+1. **[CONCEPTS.md](CONCEPTS.md)** — Embeddings, RAG pipeline, agents, multi-agent, MCP (with diagrams).
+2. **[INTERVIEW-QUESTIONS.md](INTERVIEW-QUESTIONS.md)** — Practice these.
+
+Then work the modules in order.
 
 ---
 
-## Key Projects You Should Build
+## Learning Path
 
-1. **Real Estate Research Tool** — URL → RAG with Streamlit (Exercise 5)
-2. **E-commerce Chatbot** — Semantic router for FAQ + SQL product queries (Exercise 6 + Flipkart SOW)
-3. **Leave Management MCP Server** — MCP tools for HR leave queries
-4. **CrewAI Marketing / Email Agents** — Multi-agent collaboration
-5. **Finance Data Extractor** — Simple GenAI data pipeline
+```mermaid
+graph LR
+    A[1 Foundations] --> B[2 Vector DBs]
+    B --> C[3 RAG]
+    C --> D[4 Agents]
+    D --> E[5 Multi-Agent]
+    E --> F[6 MCP]
+    F --> G[7 Projects]
+```
 
-See each project folder under `07-projects` for architecture and objectives.
+| Stage | Module | Focus |
+|-------|--------|-------|
+| 1 | [01-foundations](01-foundations) | LLM calls, parameters, prompts |
+| 2 | [02-vector-databases](02-vector-databases) | Chroma, embeddings, filtering |
+| 3 | [03-rag-systems](03-rag-systems) | Loaders, splitters, full RAG |
+| 4 | [04-agents-and-tools](04-agents-and-tools) | Tool calling, routers, SQL agents |
+| 5 | [05-multi-agent](05-multi-agent) | CrewAI crews |
+| 6 | [06-mcp](06-mcp) | MCP servers and clients |
+| 7 | [07-projects](07-projects) | Real Estate, E-commerce, Leave Management, Finance |
+| 8 | [08-fine-tuning](08-fine-tuning) | Fine-tuning exercises |
+
+Each module has a README with objectives, concepts, and links to code.
 
 ---
 
-## Tech Stack Across Materials
+## Key Projects
 
-- **LLMs:** Llama via Groq, OpenAI-compatible
-- **Frameworks:** LangChain, CrewAI, MCP
-- **Vector DBs:** ChromaDB
-- **Frontend:** Streamlit
-- **Databases:** SQLite
-- **Embeddings:** Hugging Face
-- **Package management:** uv / pip
+1. Real Estate Research Tool (URL → RAG + Streamlit)
+2. E-commerce Chatbot (semantic router + SQL)
+3. Leave Management MCP Server
+4. CrewAI Marketing / Email Agents
+5. Finance Data Extractor
+
+Details under `07-projects`.
 
 ---
 
-## Setup Recommendations
+## Setup
 
 ```bash
-# Use uv for modern projects
 uv init my-project
 uv add langchain langchain-groq chromadb streamlit
+```
 
-# Or classic
+Or:
+```bash
 python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Always use `.env` for API keys (GROQ_API_KEY, etc.). Never commit secrets.
+Use `.env` for API keys (GROQ_API_KEY, etc.). Never commit secrets.
 
 ---
 
-## Original Source
+**Next step:** Open [CONCEPTS.md](CONCEPTS.md).
 
-Materials curated from [bode_casics_aigen](https://github.com/yash9614/bode_casics_aigen).  
-Copyright notices on many solutions belong to Codebasics Inc. / LearnerX. Use for personal learning.
-
-Happy building!
+Companion path: [agentic-ai-learning-path](https://github.com/yash9614/agentic-ai-learning-path).
