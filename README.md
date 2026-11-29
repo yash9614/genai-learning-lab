@@ -2,16 +2,17 @@
 
 **Simple, beginner-friendly lab for RAG, agents, multi-agent, and MCP.**
 
-Start with concepts and interview questions, then follow the modules.
-
 ---
 
 ## Start Here
 
-1. **[CONCEPTS.md](CONCEPTS.md)** — Embeddings, RAG pipeline, agents, multi-agent, MCP (with diagrams).
-2. **[INTERVIEW-QUESTIONS.md](INTERVIEW-QUESTIONS.md)** — Practice these.
+**[ROADMAP.md](ROADMAP.md)** — Full roadmap with concepts, must-do projects, interview questions, and links for every stage.
 
-Then work the modules in order.
+Then:
+1. [CONCEPTS.md](CONCEPTS.md) — Embeddings, RAG pipeline, agents, multi-agent, MCP (with diagrams)
+2. [INTERVIEW-QUESTIONS.md](INTERVIEW-QUESTIONS.md) — Practice these
+
+Work the modules below after reading the roadmap.
 
 ---
 
@@ -72,6 +73,6 @@ Use `.env` for API keys (GROQ_API_KEY, etc.). Never commit secrets.
 
 ---
 
-**Next step:** Open [CONCEPTS.md](CONCEPTS.md).
+**Next step:** Open [ROADMAP.md](ROADMAP.md).
 
-Companion path: [agentic-ai-learning-path](https://github.com/yash9614/agentic-ai-learning-path).
+Companion deep path: [agentic-ai-learning-path](https://github.com/yash9614/agentic-ai-learning-path) → [ROADMAP](https://github.com/yash9614/agentic-ai-learning-path/blob/main/ROADMAP.md).
